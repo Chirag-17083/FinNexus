@@ -1,4 +1,4 @@
-# FinNexus – Java Full Stack Forex Trading Platform (CDAC-Ready)
+# FinNexus – Java Full Stack Forex Trading Platform
 
 FinNexus is a TradingView-inspired forex trading simulation platform built strictly with Java 17 + Spring Boot (REST) + React. It includes manual trading, robo strategies, wallet management, and analytics, designed for CDAC submissions and interview defense.
 
